@@ -2,7 +2,7 @@ import axios from 'axios';
 import { clearAuth, getValidToken } from '../utils/auth';
 
 const api = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:9070',
+  baseURL: process.env.REACT_APP_API_URL || 'https://port-0-backend-my83vhmnd21fffd4.sel3.cloudtype.app',
 });
 
 // 유효한 토큰이 있으면 Authorization 헤더 자동 첨부
